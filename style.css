@@ -1,174 +1,138 @@
-/* Thiết lập chung cho toàn trang */
-* {
-    box-sizing: border-box;
+/* Thiết lập chung và hình nền cho toàn bộ trang */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fff8e1; /* Màu nền dự phòng hài hòa với tông sáng của ảnh */
+    background-image: url("images.jpg"); /* Gắn tệp ảnh nền */
+    background-size: cover; /* Phủ kín toàn bộ màn hình */
+    background-position: center; /* Căn giữa bức tranh đối lập xanh - vàng */
+    background-attachment: fixed; /* Giữ hình nền cố định khi cuộn trang */
+    background-repeat: no-repeat; /* Không lặp lại ảnh */
+    color: #2d3436;
+    line-height: 1.6;
     margin: 0;
     padding: 0;
 }
 
-body {
-    font-family: Arial, Helvetica, sans-serif;
-    line-height: 1.6;
-    color: #222;
-    background-color: #f4f9f4;
-}
-
-/* Khung chứa căn giữa nội dung */
-.container {
-    width: 90%;
-    max-width: 1000px;
-    margin: 0 auto;
-}
-
-/* Header & Menu */
-.header {
-    background-color: #1b6b3a;
-    color: #fff;
-    padding: 16px 0;
-}
-
-.header-content {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    flex-wrap: wrap;
-}
-
-.logo {
-    font-size: 22px;
-}
-
-.nav a {
-    color: #fff;
-    text-decoration: none;
-    margin-left: 20px;
-    font-weight: bold;
-}
-
-.nav a:hover {
-    text-decoration: underline;
-}
-
-/* Banner giới thiệu */
-.hero {
-    background-color: #2e8b57;
-    color: #fff;
+/* Định dạng phần đầu trang */
+header {
+    background-color: rgba(27, 107, 58, 0.92);
+    color: white;
     text-align: center;
-    padding: 50px 20px;
+    padding: 25px 15px;
 }
 
-.hero h2 {
+header h1 {
+    margin: 0;
     font-size: 28px;
-    margin-bottom: 12px;
 }
 
-.hero p {
-    font-size: 17px;
-    margin-bottom: 20px;
+.khau-hieu {
+    font-style: italic;
+    margin: 8px 0 15px 0;
+    color: #d8f3dc;
 }
 
-.btn {
-    display: inline-block;
-    background-color: #fff;
-    color: #1b6b3a;
-    padding: 10px 22px;
-    border-radius: 6px;
+/* Thanh điều hướng */
+nav a {
+    color: #ffffff;
     text-decoration: none;
     font-weight: bold;
+    margin: 0 10px;
 }
 
-.btn:hover {
-    background-color: #e2f3e8;
+nav a:hover {
+    text-decoration: underline;
+    color: #b7e4c7;
 }
 
-/* Các phần nội dung */
-.section {
-    padding: 40px 0;
+/* Khung nội dung chính căn giữa */
+main {
+    width: 85%;
+    max-width: 900px;
+    margin: 20px auto;
 }
 
-.section-title {
-    color: #1b6b3a;
-    margin-bottom: 20px;
-    border-left: 5px solid #2e8b57;
-    padding-left: 12px;
-}
-
-/* Chia 3 cột bằng Flexbox */
-.card-group {
-    display: flex;
-    gap: 20px;
-    flex-wrap: wrap;
-}
-
-.card {
-    background-color: #fff;
-    border: 1px solid #d4e8da;
-    border-radius: 8px;
+/* Các khối nội dung */
+.khung-noi-dung {
+    background-color: rgba(255, 255, 255, 0.92); /* Nền trắng mờ giúp chữ dễ đọc trên tranh nền nhiều màu */
+    border: 1px solid #b7e4c7;
+    border-left: 6px solid #2d6a4f;
+    border-radius: 6px;
     padding: 20px;
-    flex: 1;
-    min-width: 250px;
+    margin-bottom: 20px;
 }
 
-.card h3 {
+h2 {
     color: #1b6b3a;
-    margin-bottom: 10px;
+    margin-top: 0;
 }
 
-/* Bảng phân loại rác */
-.trash-table {
+/* Định dạng Bảng phân loại rác */
+table {
     width: 100%;
     border-collapse: collapse;
-    background-color: #fff;
+    margin-top: 10px;
 }
 
-.trash-table th,
-.trash-table td {
-    border: 1px solid #cde0d3;
-    padding: 12px 15px;
+th, td {
+    border: 1px solid #95d5b2;
+    padding: 10px;
     text-align: left;
 }
 
-.trash-table th {
-    background-color: #1b6b3a;
-    color: #fff;
+th {
+    background-color: #2d6a4f;
+    color: white;
 }
 
-/* Nhãn màu thùng rác */
-.badge {
-    display: inline-block;
-    color: #fff;
-    padding: 4px 10px;
+/* Lớp màu sắc nhận diện thùng rác */
+.mau-xanh {
+    color: #1b6b3a;
+    font-weight: bold;
+}
+
+.mau-vang {
+    color: #d97706;
+    font-weight: bold;
+}
+
+.mau-xam {
+    color: #4b5563;
+    font-weight: bold;
+}
+
+/* Định dạng Biểu mẫu (Form) */
+input[type="text"], textarea {
+    width: 95%;
+    padding: 8px;
+    border: 1px solid #95d5b2;
     border-radius: 4px;
-    font-size: 14px;
+    margin-top: 4px;
 }
 
-.blue { background-color: #1e73be; }
-.green { background-color: #2e8b57; }
-.gray { background-color: #6c757d; }
-
-/* Danh sách hành động xanh */
-.green-list {
-    background-color: #fff;
-    padding: 25px 40px;
-    border-radius: 8px;
-    border: 1px solid #d4e8da;
-}
-
-.green-list li {
-    margin-bottom: 10px;
-}
-
-/* Chân trang */
-.footer {
+button {
     background-color: #1b6b3a;
-    color: #fff;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 16px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #2d6a4f;
+}
+
+/* Định dạng chân trang */
+footer {
+    background-color: rgba(27, 107, 58, 0.92);
+    color: white;
     text-align: center;
-    padding: 18px 0;
+    padding: 15px;
     margin-top: 30px;
 }
 
-bộ-chọn {
-    background-image: url("https://ungphosuco.vn/wp-content/uploads/2024/01/Anh-chup-Man-hinh-2024-01-23-luc-11.31.17.png");
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
+footer a {
+    color: #d8f3dc;
 }
