@@ -1,0 +1,167 @@
+/* Thiết lập chung cho toàn trang */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+    color: #222;
+    background-color: #f4f9f4;
+}
+
+/* Khung chứa căn giữa nội dung */
+.container {
+    width: 90%;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+/* Header & Menu */
+.header {
+    background-color: #1b6b3a;
+    color: #fff;
+    padding: 16px 0;
+}
+
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.logo {
+    font-size: 22px;
+}
+
+.nav a {
+    color: #fff;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: bold;
+}
+
+.nav a:hover {
+    text-decoration: underline;
+}
+
+/* Banner giới thiệu */
+.hero {
+    background-color: #2e8b57;
+    color: #fff;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.hero h2 {
+    font-size: 28px;
+    margin-bottom: 12px;
+}
+
+.hero p {
+    font-size: 17px;
+    margin-bottom: 20px;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #fff;
+    color: #1b6b3a;
+    padding: 10px 22px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background-color: #e2f3e8;
+}
+
+/* Các phần nội dung */
+.section {
+    padding: 40px 0;
+}
+
+.section-title {
+    color: #1b6b3a;
+    margin-bottom: 20px;
+    border-left: 5px solid #2e8b57;
+    padding-left: 12px;
+}
+
+/* Chia 3 cột bằng Flexbox */
+.card-group {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background-color: #fff;
+    border: 1px solid #d4e8da;
+    border-radius: 8px;
+    padding: 20px;
+    flex: 1;
+    min-width: 250px;
+}
+
+.card h3 {
+    color: #1b6b3a;
+    margin-bottom: 10px;
+}
+
+/* Bảng phân loại rác */
+.trash-table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #fff;
+}
+
+.trash-table th,
+.trash-table td {
+    border: 1px solid #cde0d3;
+    padding: 12px 15px;
+    text-align: left;
+}
+
+.trash-table th {
+    background-color: #1b6b3a;
+    color: #fff;
+}
+
+/* Nhãn màu thùng rác */
+.badge {
+    display: inline-block;
+    color: #fff;
+    padding: 4px 10px;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+.blue { background-color: #1e73be; }
+.green { background-color: #2e8b57; }
+.gray { background-color: #6c757d; }
+
+/* Danh sách hành động xanh */
+.green-list {
+    background-color: #fff;
+    padding: 25px 40px;
+    border-radius: 8px;
+    border: 1px solid #d4e8da;
+}
+
+.green-list li {
+    margin-bottom: 10px;
+}
+
+/* Chân trang */
+.footer {
+    background-color: #1b6b3a;
+    color: #fff;
+    text-align: center;
+    padding: 18px 0;
+    margin-top: 30px;
+}
